@@ -1,0 +1,75 @@
+# Copyright (C) 2026 Uladzimir Kulesh
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Mroya Studio <hello@mroya.eu>\n"
+"Last-Translator: Uladzimir Kulesh <hello@mroya.eu>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-04T10:17:18+00:00\n"
+"Project-Id-Version: Mroya Child WordPress Theme 1.1.1\n"
+"Report-Msgid-Bugs-To: hello@mroya.eu\n"
+"X-Domain: mroya-child\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:3
+msgid "Mroya Child"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:4
+msgid "https://mroya.eu/portfolio/mroya/"
+msgstr ""
+
+#. Description of the theme
+#: style.css:7
+msgid "Mroya Child Theme."
+msgstr ""
+
+#. Author of the theme
+#: style.css:5
+msgid "Uladzimir Kulesh"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:6
+msgid "https://mroya.eu/"
+msgstr ""
+
+#: patterns/header.php:3
+msgctxt "Pattern title"
+msgid "Default header"
+msgstr ""
+
+#: patterns/header.php:5
+msgctxt "Pattern description"
+msgid "Default header section."
+msgstr ""
+
+#: patterns/header.php:28
+msgid "Home"
+msgstr ""
+
+#: patterns/header.php:29
+msgid "Services"
+msgstr ""
+
+#: patterns/header.php:30
+msgid "Insights"
+msgstr ""
+
+#: patterns/header.php:31
+msgid "Contact"
+msgstr ""
+
+#: patterns/header.php:32
+msgid "About"
+msgstr ""
+
+#: patterns/header.php:39
+msgctxt "Header button text"
+msgid "Get in Touch"
+msgstr ""

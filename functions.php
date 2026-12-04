@@ -103,10 +103,10 @@ add_action( 'after_setup_theme', 'mroya_child_editor_style' );
 /**
  * Unregisters block patterns.
  *
- * @since Mroya Personal 1.1.0
+ * @since Mroya Child 1.1.0
  * @return void
  */
-function mroya_personal_unregister_block_patterns() {
+function mroya_child_unregister_block_patterns() {
 	// unregister_block_pattern( 'mroya/page-about' );
 	// unregister_block_pattern( 'mroya/page-contact' );
 	// unregister_block_pattern( 'mroya/section-about' );
@@ -125,4 +125,4 @@ function mroya_personal_unregister_block_patterns() {
 	// unregister_block_pattern( 'mroya/section-team' );
 	// unregister_block_pattern( 'mroya/section-testimonials' );
 }
-add_action( 'init', 'mroya_personal_unregister_block_patterns', 999 );
+add_action( 'init', 'mroya_child_unregister_block_patterns', 999 );
