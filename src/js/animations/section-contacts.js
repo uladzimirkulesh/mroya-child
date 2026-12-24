@@ -8,7 +8,7 @@ export function sectionContacts() {
 		const text = section.querySelector( '.section__text' );
 
 		if ( text ) {
-			gsap.effects.splitTextWords( text );
+			gsap.effects.revealTextWords( text );
 		}
 	} );
 }
