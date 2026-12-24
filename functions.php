@@ -20,7 +20,7 @@
  * @return void
  */
 function mroya_child_assets() {
-	$suffix = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ? '' : '.min';
+	$suffix  = defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ? '' : '.min';
 	$version = wp_get_theme()->get( 'Version' );
 
 	// Child theme stylesheet.
@@ -56,7 +56,7 @@ function mroya_child_assets() {
 			get_stylesheet_directory_uri() . '/assets/css/animations' . $suffix . '.css',
 			array(
 				'mroya-child-style',
-				'mroya-premium-screen'
+				'mroya-premium-screen',
 			),
 			$version
 		);
@@ -72,7 +72,7 @@ function mroya_child_assets() {
 			get_stylesheet_directory_uri() . '/assets/js/animations' . $suffix . '.js',
 			array(
 				'mroya-child-screen',
-				'mroya-premium-screen'
+				'mroya-premium-screen',
 			),
 			$version,
 			true
